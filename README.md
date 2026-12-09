@@ -86,7 +86,7 @@ Keterangan:
 Untuk menyesuaikan model dengan data suhu, digunakan persamaan:
 
 \[
-T(t)=T_a+\Delta T(1-e^{-t/\tau})
+T(t)=T_a+\Δ T(1-e^{-t/\tau})
 \]
 
 Keterangan:
