@@ -190,7 +190,7 @@ E=|42,6892-42,6803|
 E=0,008855^\circ C
 \]
 
-Hasil tersebut menunjukkan bahwa metode RK4 memberikan hasil yang lebih dekat dengan solusi analitik dibandingkan metode Euler.
+Hasil tersebut menunjukkan bahwa metode RK4 memberikan hasil yang lebih dekat menggunakan solusi analitik dibandingkan dengan metode Euler.
 
 Berdasarkan simulasi, baterai mencapai target suhu 40°C pada waktu sekitar 384,9839 detik.
 
